@@ -4,7 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Award, Users, MapPin, TrendingUp, Star, Home, Shield, Clock } from "lucide-react";
+import { Award, MapPin, TrendingUp, Star, Home, Shield, Clock } from "lucide-react";
 
 export default function AboutPage() {
   const stats = [

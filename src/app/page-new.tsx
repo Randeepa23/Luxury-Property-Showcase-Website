@@ -26,7 +26,7 @@ export default function HomePage() {
             Discover Luxury
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-gray-200">
-            Exclusive properties in the world's most prestigious locations
+            Exclusive properties in the world&apos;s most prestigious locations
           </p>
           
           {/* Search Bar */}
