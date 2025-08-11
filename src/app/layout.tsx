@@ -16,9 +16,6 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Luxury Properties - Premium Real Estate",
   description: "Discover exclusive luxury properties in the world's most prestigious locations. Your dream home awaits.",
-  icons: {
-    icon: '/favicon.ico',
-  },
 };
 
 export default function RootLayout({
